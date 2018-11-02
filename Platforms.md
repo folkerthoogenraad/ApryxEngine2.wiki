@@ -21,8 +21,8 @@ Mantle | Not Supported
 
 ## Supporting a different platform
 If you want to support an currently unsupported platform you need to implement the following classes for your platform of choice:
- - `Window`. This class creates a window on your current platform.
- - `Context`. This class handles all the resources and resource loading on the given platform.
+ - `Window`. This class creates a window on your current platform. See [Win32Window](https://github.com/folkerthoogenraad/ApryxEngine2/blob/master/ApryxEngine/src/win32/Win32Window.cpp) for more info
+ - `Context`. This class handles all the resources and resource loading on the given platform.See [Win32Context](https://github.com/folkerthoogenraad/ApryxEngine2/blob/master/ApryxEngine/src/win32/Win32Context.cpp) for more info
 
 ## Supporting a different rendering engine
 If you want to support an currently unsupported rendering engine you need to implement the following classes into your platform:
