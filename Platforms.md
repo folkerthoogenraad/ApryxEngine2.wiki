@@ -29,4 +29,5 @@ If you want to support an currently unsupported rendering engine you need to imp
  - `Graphics2D`
  - `Texture`
  - `Surface`
+
 There is a bit more to it, though, so I'm not quite sure how this should work yet, because the platform layer also initializes the rendering engine. This should be changed someday, but won't soon.
